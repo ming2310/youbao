@@ -1,0 +1,8 @@
+# 所有文本文件默认自动转换（提交 LF，检出时 Windows 用 CRLF，Linux/mac 用 LF）
+* text=auto
+
+# 针对你的项目文件类型，明确规则（可选，更严谨）
+*.java text
+*.xml text
+*.html text
+*.properties text
